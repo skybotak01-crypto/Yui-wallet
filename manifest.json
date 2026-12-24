@@ -2,8 +2,8 @@
  "name": "Yuu Wallet",
  "short_name": "Yuu Wallet",
  "display": "standalone",
- "background_color": "#14606e",
- "theme_color": "#14606e",
+ "background_color": "#05090b",
+ "theme_color": "#05090b",
  "icons": [
   {
    "src": "icon-192.png",
